@@ -1,1 +1,1 @@
-Completed end-to-end testing of the PMC rates flow in UAT. We confirmed that the Nexus Gateway CSDR worker consumed test messages from the Kafka topic and wrote them to the inbound table. The stored procedure then processed the data through staging into the live table as expected. Closing this Jira.
+
